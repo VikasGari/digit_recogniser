@@ -1,0 +1,12 @@
+*.ipynb
+venv
+data
+__pycache__
+*.pt
+*.ckpt
+.ruff_cache
+.pytest_cache
+*.egg-info/
+dist/
+build/
+*.log

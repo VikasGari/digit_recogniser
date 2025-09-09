@@ -1,0 +1,9 @@
+# Runtime
+torch
+torchvision
+numpy
+pillow
+gradio
+
+# Dev (optional)
+ruff
